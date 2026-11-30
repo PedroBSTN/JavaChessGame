@@ -1,5 +1,8 @@
 # JavaChess ♟️
 
+<img width="600" height="240" alt="image" src="https://github.com/user-attachments/assets/39e3509d-29c5-4dce-88c5-bc6b35f2db27" />
+
+
 ## 🇧🇷 Descrição
 
 JavaChess é um motor de xadrez desenvolvido em Java puro, utilizando Programação Orientada a Objetos. O projeto implementa as principais regras oficiais do jogo, incluindo movimentação completa das peças, validação de jogadas, xeque, xeque-mate, afogamento (stalemate), roque, promoção de peões e captura en passant.
@@ -55,5 +58,4 @@ The main goal of this project was to practice programming logic, data structures
 javac *.java
 java Main
 
-<img width="600" height="240" alt="image" src="https://github.com/user-attachments/assets/bff61627-acc2-4dee-ac76-39bf465a7cb1" />
 
