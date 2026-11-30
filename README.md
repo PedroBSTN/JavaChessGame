@@ -54,3 +54,6 @@ The main goal of this project was to practice programming logic, data structures
 ```bash
 javac *.java
 java Main
+
+<img width="600" height="240" alt="image" src="https://github.com/user-attachments/assets/bff61627-acc2-4dee-ac76-39bf465a7cb1" />
+
